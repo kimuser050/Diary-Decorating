@@ -1,0 +1,56 @@
+
+body {
+    width: 100vw;   
+    height: 100vh;
+    background-color: azure;
+    margin: 0; 
+    overflow: hidden;
+}
+
+h1 {
+  height: 15vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Macondo", cursive;
+  font-size: 80px;
+}
+.bord {
+  width: 55%;
+  height: 60vh;  
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  grid-template-rows: repeat(3, 1fr);
+  gap: 12px;
+
+}
+.bord > div {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; 
+  position: relative;
+}
+
+.bord > div img {
+  width: 100%;
+  height: 100%;      
+  object-fit: cover;  
+  transition: filter 0.5s ease;
+}
+
+.bord > div p {
+  margin: 4px 0 0;
+  text-align: center;
+  font-size: 14px;
+  background: white;
+}
+
+img:hover {
+  filter: brightness(0.7);
+}
+.last{
+    height: 10px;
+    margin-left: 200px;
+}
